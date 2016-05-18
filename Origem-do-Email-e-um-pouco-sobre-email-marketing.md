@@ -1,6 +1,6 @@
 Quando a internet chegou, todos ficaram perplexos e animados com todo o potencial que poderia ser explorado da rede. Logo começaram a surgir muitas das funções que usamos até hoje e uma delas é o correio eletrônico (Ou mais conhecido como email).
 
-                    ![email marketing](http://www.criarumemail.com/imagem/como-criar-email.jpg)
+![email marketing](http://cursos.desenvolveti.com.br/files/sites/150/2015/06/email-logo1.png)
 
 Isso surgiu em 1977 com um programa chamado ARPANET, que possibilitava o envio de mensagens bem curtas pela internet. Um tempo depois surgiram os primeiros serviços de hospedagens e com eles vieram provedores famosos como o HOTMAIL, que foi o primeiro gratuito a ser lançado. O serviço foi evoluindo e evoluindo, até chegar no email que conhecemos hoje. O que era usado apenas para comunicações mais pontuais, passou a ser também um canal de contato direto com consumidores.
 
