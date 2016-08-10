@@ -5,3 +5,4 @@ Eu trabalho com marketing digital há bastante tempo e a oportunidade de ver pes
 O Inbound Marketing está muito ligado ao marketing de conteúdo. Este por sua vez é baseado em produzir bastante conteúdo interessante e relevante para seu público alvo e assim conseguir atraí-lo de forma natural. Eu diria que entre todas as estratégias contidas dentro do Inbound Marketing, essa é a mais importante para uma boa performance. Se este é seu primeiro encontro com o termo "Inbound Marketing", ficou interessado em fazer, mas não sabe pode onde começar, fazer uma boa estratégia de marketing de conteúdo é um ótimo inicio. Isso porque só com essa estratégia já é possível ter uma parcela do seu público alvo, transitando em seu site.
 
 O Inbound Marketing não é fácil, mas sem dúvida é muito vantajoso para quem aceita o desafio de executá-lo com seriedade.
+Você pode aprender mais sobre [Inbound Marketing nessa página.](http://resultadosdigitais.com.br/inbound-marketing/).
