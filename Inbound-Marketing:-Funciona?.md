@@ -1,0 +1,7 @@
+Eu trabalho com marketing digital há bastante tempo e a oportunidade de ver pessoalmente várias empresas saírem de situações financeiras terríveis e prosperarem financeiramente anos depois através do Inbound Marketing. Quer saber se Inbound Marketing funciona? Sim, sem dúvida funciona. Porém não funciona quando é feito de qualquer maneira. A metodologia do Inbound Marketing é baseada em 5 etapas bastante testadas e estudadas e quando feitas da maneira erradas, automaticamente perdem o "selo de autenticidade" da estratégia.
+
+![inbound marketing](http://marketingminds.com.br/wp-content/uploads/2015/01/inbound-marketing-reason.png?08c79e)
+
+O Inbound Marketing está muito ligado ao marketing de conteúdo. Este por sua vez é baseado em produzir bastante conteúdo interessante e relevante para seu público alvo e assim conseguir atraí-lo de forma natural. Eu diria que entre todas as estratégias contidas dentro do Inbound Marketing, essa é a mais importante para uma boa performance. Se este é seu primeiro encontro com o termo "Inbound Marketing", ficou interessado em fazer, mas não sabe pode onde começar, fazer uma boa estratégia de marketing de conteúdo é um ótimo inicio. Isso porque só com essa estratégia já é possível ter uma parcela do seu público alvo, transitando em seu site.
+
+O Inbound Marketing não é fácil, mas sem dúvida é muito vantajoso para quem aceita o desafio de executá-lo com seriedade.
